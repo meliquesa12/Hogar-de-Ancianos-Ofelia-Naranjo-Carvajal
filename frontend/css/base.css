@@ -1,0 +1,114 @@
+@font-face {
+  font-family: "Source Sans 3";
+  src: url("../assets/fonts/source-sans-3.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Serif 4";
+  src: url("../assets/fonts/source-serif-4.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light;
+  --miel: #e8b970;
+  --miel-hover: #f4c985;
+  --texto-inverso-suave: #e1e8f1;
+  --fuente-texto: "Source Sans 3", "Segoe UI", sans-serif;
+  --fuente-titulos: "Source Serif 4", Georgia, serif;
+  --principal: #172f4a;
+  --principal-hover: #102238;
+  --crema: #f4ecdf;
+  --papel: #fcfaf6;
+  --lienzo-portal: #f3f6fa;
+  --borde-portal: #d6dfe9;
+  --fondo-deshabilitado: #edf1f6;
+  --blanco: #ffffff;
+  --tinta: #202837;
+  --tinta-suave: #46566b;
+  --borde: #ddd7cb;
+  --borde-control: #7a736a;
+  --borde-campo-texto: #8b9199;
+  --borde-desplegable: #d4d8de;
+  --radio-control: .65rem;
+  --radio-desplegable: 1rem;
+  --sombra-desplegable: 0 .5rem 1.25rem rgb(23 47 74 / .14);
+  --seleccion: #e8eef5;
+  --arcilla: #804817;
+  --tinte-arcilla: #f8e7c7;
+  --confirmacion: #204a78;
+  --fondo-confirmacion: #e8f1fa;
+  --rojo-error: #8d2f38;
+  --fondo-error: #fae9eb;
+  --aviso: #664118;
+  --fondo-aviso: #f9edce;
+  --radio: .875rem;
+  --texto: 1rem;
+  --titulo-primario: 1.75rem;
+  --titulo-secundario: 1.25rem;
+}
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; font: 1rem/1.55 var(--fuente-texto); color: var(--tinta); background: var(--papel); }
+a { color: var(--principal); text-underline-offset: .2em; }
+button, input, select, textarea { font: inherit; }
+[hidden], .icon-library { display: none !important; }
+::selection { background: var(--tinte-arcilla); color: var(--tinta); }
+:focus-visible { outline: 3px solid var(--principal); outline-offset: 3px; }
+h1, h2, h3, p, figure { margin: 0; }
+h1, h2, h3 { font-family: var(--fuente-titulos); color: var(--principal); line-height: 1.2; }
+h1 { font-size: var(--titulo-primario); }
+h2 { font-size: var(--titulo-secundario); }
+h3 { font-size: 1rem; }
+.icon { width: 1.25rem; height: 1.25rem; flex: none; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+.skip-link { position: fixed; z-index: 6; inset: .5rem auto auto .5rem; transform: translateY(-180%); background: var(--papel); padding: .55rem .8rem; }
+.skip-link:focus { transform: none; }
+.button { display: inline-flex; min-height: 2.75rem; align-items: center; justify-content: center; gap: .4rem; padding: .55rem .9rem; border: 1px solid transparent; border-radius: .45rem; font-weight: 700; line-height: 1.35; text-decoration: none; cursor: pointer; }
+.button-primary { background: var(--principal); color: var(--blanco); }
+.button-primary:hover { background: var(--principal-hover); }
+.button-secondary { color: var(--principal); background: var(--papel); border-color: var(--principal); }
+.button-secondary:hover { background: var(--seleccion); }
+.button-link { color: var(--principal); background: transparent; text-decoration: underline; padding-inline: 0; }
+.button-link:hover { color: var(--arcilla); }
+.button .icon { width: 1rem; height: 1rem; }
+.brand { display: inline-flex; align-items: center; gap: .65rem; min-width: 0; color: var(--principal); line-height: 1.25; text-decoration: none; }
+.brand-mark { display: grid; flex: none; place-content: center; width: 2.55rem; height: 2.55rem; border: 1px solid currentColor; border-radius: .7rem; }
+.brand strong, .brand small { display: block; }
+.brand small { font-size: .875rem; font-weight: 400; }
+.button:disabled { opacity: .68; cursor: not-allowed; }
+@media (prefers-reduced-motion: no-preference) {
+  .button, input, select, textarea { transition: background-color .16s ease, border-color .16s ease, color .16s ease; }
+}
+input, textarea { caret-color: var(--principal); }
+
+/* Keep the browser's select control on engines without a styleable picker. */
+@supports (appearance: base-select) and selector(select::picker(select)) {
+  select:not([multiple]):not([size]),
+  select:not([multiple]):not([size])::picker(select) {
+    appearance: base-select;
+  }
+  select::picker-icon { color: var(--principal); }
+  select::picker(select) {
+    max-block-size: min(18rem, 55vh);
+    margin-block: .3rem;
+    padding: .3rem;
+    overflow: auto;
+    border: 1px solid var(--borde-desplegable);
+    border-radius: var(--radio-desplegable);
+    background: var(--blanco);
+    color: var(--tinta);
+    box-shadow: var(--sombra-desplegable);
+  }
+  select:not([multiple]):not([size]) option {
+    min-height: 2.5rem;
+    padding: .45rem .65rem;
+    border-radius: .5rem;
+  }
+  select:not([multiple]):not([size]) option:is(:hover, :focus-visible, :checked) {
+    background: var(--seleccion);
+    color: var(--principal);
+  }
+}

@@ -1,0 +1,71 @@
+
+.nav-demonstration {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding: .5rem .7rem;
+  font-weight: 700;
+}
+.demo-toolbar {
+  border-bottom: 1px solid var(--borde);
+  background: var(--crema);
+  color: var(--principal);
+}
+.demo-toolbar-inner {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .65rem 1.15rem;
+  width: min(100% - 2rem, 83rem);
+  margin-inline: auto;
+  min-height: 3.65rem;
+  padding-block: .55rem;
+}
+.demo-profile-control, .demo-permissions label { display: flex; align-items: center; gap: .55rem; font-weight: 650; }
+.demo-permissions { display: flex; flex-wrap: wrap; gap: .2rem 1rem; }
+.demo-profile-control select {
+  min-height: 2.75rem;
+  padding: .45rem .55rem;
+  color: var(--blanco);
+  background: var(--principal);
+  border: 1px solid var(--principal);
+  border-radius: var(--radio-control);
+}
+.demo-profile-control select::picker-icon { color: var(--miel); }
+.demo-permissions label { min-height: 2.75rem; cursor: pointer; }
+.demo-permissions input { width: 1.1rem; height: 1.1rem; accent-color: var(--principal); }
+.demo-exit { display: inline-flex; align-items: center; min-height: 2.75rem; margin-inline-start: auto; }
+.demo-selection {
+  display: grid;
+  grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr);
+  gap: 1.65rem clamp(1.65rem, 6vw, 6rem);
+  border-top: 1px solid var(--borde);
+}
+.demo-selection h2 { font-size: clamp(1.9rem, 3.9vw, 3.15rem); font-weight: 600; letter-spacing: -.025em; }
+.demo-selection p { max-width: 42ch; margin-top: .7rem; }
+.demo-profiles { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--borde); }
+.demo-profiles li { border-bottom: 1px solid var(--borde); }
+.demo-profiles a { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .15rem 1rem; padding: .85rem .75rem; text-decoration: none; }
+.demo-profiles a:hover, .demo-profiles a:focus-visible { background: var(--seleccion); }
+.demo-profiles a::after {
+  content: "";
+  grid-area: 1 / 2 / 3;
+  align-self: center;
+  width: .45rem;
+  height: .45rem;
+  border: solid var(--arcilla);
+  border-width: 0 1.5px 1.5px 0;
+  margin-right: .25rem;
+  transform: rotate(-45deg);
+}
+.demo-profiles strong { color: var(--principal); text-decoration: underline; }
+.demo-profiles span { grid-column: 1; color: var(--tinta-suave); }
+@media (max-width: 48rem) {
+  .demo-selection { grid-template-columns: 1fr; }
+  .demo-toolbar-inner { column-gap: .85rem; row-gap: .2rem; }
+  .demo-exit { margin-inline-start: 0; }
+}
+@media (max-width: 25rem) {
+  .demo-profile-control { flex-wrap: wrap; }
+}
+
