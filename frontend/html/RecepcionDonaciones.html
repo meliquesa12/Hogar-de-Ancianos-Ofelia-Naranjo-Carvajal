@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="es-CR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Recepción de donaciones | Hogar de Ancianos Ofelia Carvajal</title>
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/sistema.css">
+  <link rel="stylesheet" href="../css/navegacion.css">
+  <link rel="stylesheet" href="../css/demostracion.css">
+  <script src="../js/demostracion.js" defer></script>
+  <script src="../js/navegacion.js" defer></script>
+  <script src="../js/sistema.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Ir al contenido</a>
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><symbol id="i-hogar" viewBox="0 0 24 24"><path d="m3 11 9-7 9 7M6 10v10h12V10M10 20v-6h4v6"/></symbol><symbol id="i-usuarios" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8" cy="10" r="2"/><path d="M5 16c1-2 5-2 6 0m3-6h4m-4 4h4"/></symbol><symbol id="i-calendario" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18m-12 5 2 2 4-4"/></symbol><symbol id="i-puerta" viewBox="0 0 24 24"><path d="M4 21h16M7 21V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v16M13.8 12h.1"/></symbol><symbol id="i-salud" viewBox="0 0 24 24"><path d="M12 20S4 15 4 9a4.3 4.3 0 0 1 8-2 4.3 4.3 0 0 1 8 2c0 6-8 11-8 11z"/><path d="M4.5 12h4l2-3 2 6 2-3h5"/></symbol><symbol id="i-donaciones" viewBox="0 0 24 24"><path d="M3 8l9-4 9 4v9l-9 4-9-4zM3 8l9 4 9-4m-9 4v9m-4-15 9 4"/></symbol><symbol id="i-pastel" viewBox="0 0 24 24"><rect x="4" y="12" width="16" height="8" rx="2"/><path d="M4 16c3 1 4-2 8 0s5-1 8 0m-8-4V8m0-4c1 1 1.4 2 .1 3-.9-.4-1.3-1.7-.1-3z"/></symbol><symbol id="i-incidencias" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="16" rx="2"/><path d="M9 5V3h6v2m-6 6h6m-6 4h6"/></symbol><symbol id="i-campana" viewBox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 6-2 6-2 9h16c0-3-2-3-2-9m-8 12a2 2 0 0 0 4 0"/></symbol><symbol id="i-panel" viewBox="0 0 24 24"><path d="M4 19h16M7 16v-4m5 4V8m5 8V5"/></symbol><symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol></svg>
+  <header class="site-masthead">
+    <div class="masthead-inner">
+      <a href="Index.html" class="brand"><span class="brand-mark"><svg class="icon" aria-hidden="true"><use href="#i-hogar"></use></svg></span><span><strong>Ofelia Carvajal</strong><small>Hogar de Ancianos · Desamparados</small></span></a>
+      <button type="button" class="navigation-toggle" data-navigation-toggle aria-controls="navegacion-general" aria-expanded="false" hidden><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg> Menú</button>
+      <nav class="general-navigation" id="navegacion-general" aria-label="Navegación general">
+        <details>
+          <summary>El Hogar</summary>
+          <ul>
+            <li><a href="Index.html#el-hogar">Conocer el Hogar</a></li>
+            <li><a href="Index.html#familias">Orientación para familias</a></li>
+            <li><a href="Index.html#colaborar">Cómo colaborar</a></li>
+            <li><a href="Index.html#contacto">Contacto y ubicación</a></li>
+          </ul>
+        </details>
+        <a href="InicioSesion.html" class="button button-primary nav-signin" data-demo-public>Iniciar sesión</a>
+        <a class="nav-demonstration" href="Index.html#demostracion" data-demo-public>Ver demostración</a>
+      </nav>
+    </div>
+  </header>
+  <div class="demo-toolbar" data-demo-toolbar hidden>
+    <div class="demo-toolbar-inner">
+      <div class="demo-profile-control">
+        <label for="perfil-demostracion">Perfil de demostración</label>
+        <select id="perfil-demostracion"></select>
+      </div>
+      <label class="demo-medication" data-demo-medication hidden><input type="checkbox"> Permiso de medicación</label>
+      <a class="demo-exit" href="Index.html#demostracion">Salir de la demostración</a>
+    </div>
+  </div>
+
+  <div class="portal-layout">
+    <div class="workspace-panel">
+      <main class="content" id="contenido">
+        <p class="prototype-note">Demostración con datos ficticios</p>
+        <div class="page-heading">
+          <div><h1>Recepción de donaciones</h1><p>Registre un aporte en especie recibido por el Hogar.</p></div>
+          
+        </div>
+        <section class="panel">
+  <div class="section-heading"><h2>Datos de la recepción</h2></div>
+  <form method="post" data-demo-message="Formulario validado con datos de demostración. No se guardaron cambios.">
+    <div class="field-grid"><div class="field"><label for="campo-donante">Nombre del donante</label><input type="text" id="campo-donante" name="donante" required></div>
+<div class="field"><label for="campo-articulo">Artículo</label><input type="text" id="campo-articulo" name="articulo" required></div>
+<div class="field"><label for="campo-necesidad">Necesidad asociada</label><select id="campo-necesidad" name="necesidad" required><option value="">Seleccione una opción</option><option>Toallas</option><option>Jabón líquido</option><option>Libros</option></select></div>
+<div class="field"><label for="campo-cantidad">Cantidad recibida</label><input type="number" id="campo-cantidad" name="cantidad" required min="1"></div>
+<div class="field"><label for="campo-fecha">Fecha de recepción</label><input type="date" id="campo-fecha" name="fecha" required></div>
+<div class="field field-wide"><label for="campo-observaciones">Observaciones (opcional)</label><textarea id="campo-observaciones" name="observaciones" rows="3"></textarea></div></div>
+    <div class="form-actions"><button class="button button-primary" type="submit" data-demo-submit disabled>Validar recepción</button></div>
+    <p class="feedback" tabindex="-1" role="status" data-kind="info" hidden></p>
+  </form>
+</section><div class="form-actions"><a class="button button-link" href="NecesidadesHogar.html">Consultar necesidades</a></div>
+      </main>
+    </div>
+  </div>
+</body>
+</html>
